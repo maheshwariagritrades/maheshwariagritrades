@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maheshwari Agri Trades connects Gulf buyers with Indian suppliers of turmeric, red chilli and non-basmati rice through commission-based sourcing support.">
+  <meta name="theme-color" content="#173c2d">
+  <title>Maheshwari Agri Trades | Indian Agri Sourcing Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --forest:#173c2d;--forest2:#245640;--leaf:#4f8b4b;--gold:#d9a441;
+      --cream:#f7f4ec;--paper:#fffdf8;--ink:#20352b;--muted:#68766d;
+      --line:#e7e1d4;--white:#fff;--shadow:0 18px 55px rgba(24,55,40,.10);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{background:var(--forest);color:#f8f3e8;font-size:12px;letter-spacing:.08em}
+    .topline .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
+    header{background:rgba(255,253,248,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:13px;min-width:220px}
+    .brand img{width:82px;height:72px;object-fit:contain}
+    .brand strong{display:block;font-family:"Playfair Display",serif;font-size:18px;line-height:1.1;color:var(--forest)}
+    .brand small{display:block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--leaf);margin-top:5px}
+    .links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600;color:#526258}
+    .links a:hover{color:var(--leaf)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;padding:13px 19px;background:var(--forest);color:#fff;font-size:13px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--leaf);transform:translateY(-1px)}
+    .menu{display:none;background:none;border:0;font-size:25px;color:var(--forest)}
+    .hero{background:var(--cream);overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(79,139,75,.16);border-radius:50%;right:-180px;top:-210px;box-shadow:0 0 0 45px rgba(79,139,75,.035),0 0 0 90px rgba(79,139,75,.025)}
+    .hero-grid{min-height:590px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:54px;padding:72px 0;position:relative;z-index:1}
+    .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.19em;font-weight:700;color:var(--leaf);display:flex;align-items:center;gap:10px}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600;line-height:1.13}
+    h1{font-size:clamp(42px,5.4vw,70px);color:var(--forest);margin:19px 0}
+    h1 em{font-style:normal;color:var(--leaf)}
+    .hero-copy{font-size:16px;color:#637168;max-width:530px}
+    .hero-actions{display:flex;gap:13px;align-items:center;margin-top:30px;flex-wrap:wrap}
+    .btn.gold{background:var(--gold);color:#1e3428}
+    .btn.gold:hover{background:#e5b95f}
+    .micro{font-size:11px;color:#718076;margin-top:18px}
+    .hero-art{position:relative;min-height:390px;display:flex;align-items:center;justify-content:center}
+    .photo-frame{width:100%;height:390px;border-radius:48% 48% 8px 8px;overflow:hidden;position:relative;box-shadow:var(--shadow);background:#d7dfc9}
+    .photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+    .photo-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(17,48,33,.62))}
+    .photo-label{position:absolute;z-index:2;bottom:26px;left:28px;color:white}
+    .photo-label b{font-family:"Playfair Display",serif;font-size:25px;display:block}
+    .photo-label span{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .seal{position:absolute;z-index:3;right:-18px;top:38px;background:var(--gold);color:var(--forest);width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font-size:10px;font-weight:700;line-height:1.35;letter-spacing:.07em;transform:rotate(9deg);border:7px solid var(--cream)}
+    .trustbar{background:var(--forest);color:#f7f2e8}
+    .trustbar .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;gap:20px}
+    .trust{display:flex;align-items:center;gap:13px;font-size:12px;letter-spacing:.03em}
+    .trust i{font-style:normal;color:var(--gold);font-size:22px}
+    section{padding:88px 0}
+    .section-head{max-width:660px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(32px,4vw,47px);color:var(--forest);margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .products{background:var(--paper)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .product{background:#fff;border:1px solid var(--line);box-shadow:0 8px 30px rgba(26,55,39,.045);overflow:hidden;transition:.25s}
+    .product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .product .image{height:220px;overflow:hidden;position:relative}
+    .product .image img{width:100%;height:100%;object-fit:cover;transition:.5s}
+    .product:hover .image img{transform:scale(1.05)}
+    .number{position:absolute;top:15px;left:15px;background:var(--gold);color:var(--forest);font-weight:700;font-size:11px;padding:7px 10px}
+    .product-body{padding:23px}
+    .product h3{font-size:25px;color:var(--forest);margin:0 0 9px}
+    .product p{font-size:13px;color:var(--muted);margin:0 0 15px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}
+    .tag{font-size:10px;border:1px solid var(--line);padding:5px 8px;color:#52665a;border-radius:2px}
+    .model{background:var(--cream)}
+    .model-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .model h2{font-size:clamp(33px,4vw,48px);color:var(--forest);margin:14px 0}
+    .model p{color:var(--muted)}
+    .steps{display:grid;gap:0}
+    .step{display:grid;grid-template-columns:54px 1fr;gap:17px;padding:20px 0;border-bottom:1px solid #e1dacb}
+    .step:last-child{border:0}
+    .step-no{width:42px;height:42px;border:1px solid var(--gold);color:var(--forest);border-radius:50%;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:19px}
+    .step h3{font-size:20px;margin:0 0 5px;color:var(--forest)}
+    .step p{font-size:12px;margin:0}
+    .markets{background:var(--forest);color:#fff}
+    .markets .section-head h2{color:#fff}
+    .markets .section-head p{color:#c6d2c9}
+    .market-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .market{border:1px solid rgba(255,255,255,.2);padding:24px 18px;min-height:120px}
+    .market b{display:block;font-family:"Playfair Display",serif;font-size:22px;color:#f2c66e}
+    .market span{font-size:11px;color:#d0dbd2}
+    .disclaimer{font-size:11px;color:#c1d0c5;margin-top:20px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-mark{background:var(--cream);padding:35px;display:grid;place-items:center;min-height:330px}
+    .about-mark img{width:min(100%,400px);height:auto;object-fit:contain}
+    .about h2{font-size:clamp(32px,4vw,46px);color:var(--forest);margin:12px 0}
+    .about p{color:var(--muted)}
+    .values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .value{border-left:2px solid var(--gold);padding:5px 0 5px 13px;font-size:12px;font-weight:700;color:var(--forest)}
+    .contact{background:#f5f1e7}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}
+    .contact h2{font-size:clamp(33px,4vw,48px);color:var(--forest);margin:12px 0}
+    .contact p{color:var(--muted);font-size:14px}
+    form{background:#fff;padding:30px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{font-size:11px;font-weight:700;color:#4d6255;display:block;margin-bottom:6px}
+    input,select,textarea{width:100%;border:1px solid #e4e1d8;padding:12px;font:13px "DM Sans",sans-serif;background:#fffdf9;color:var(--ink);border-radius:2px;outline-color:var(--leaf)}
+    textarea{min-height:105px;resize:vertical}
+    .full{grid-column:1/-1}
+    .form-note{font-size:10px;color:#78857b}
+    footer{background:#102d21;color:#d7e0d8;padding:36px 0}
+    .foot{display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .foot-brand{display:flex;align-items:center;gap:12px}
+    .foot-brand img{width:58px;height:54px;object-fit:contain;background:#fff;border-radius:3px}
+    .foot-brand b{font-family:"Playfair Display",serif;font-size:18px}
+    footer small{font-size:10px;color:#aebfb2}
+    @media(max-width:850px){
+      .links{display:none;position:absolute;left:0;right:0;top:88px;background:var(--paper);padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+      .links.open{display:flex}.menu{display:block}.nav-cta{display:none}
+      .hero-grid,.model-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}
+      .hero-grid{padding:55px 0}.hero-art{min-height:330px}.photo-frame{height:330px}
+      .product-grid{grid-template-columns:1fr 1fr}
+      .market-grid{grid-template-columns:1fr 1fr}
+      .trustbar .wrap{grid-template-columns:1fr;gap:12px}
+      section{padding:65px 0}
+    }
+    @media(max-width:560px){
+      .wrap{width:min(100% - 30px,1160px)}
+      .topline .wrap{font-size:9px}
+      .brand img{width:65px;height:62px}.brand strong{font-size:16px}
+      .hero-grid{min-height:auto}.hero-art{min-height:270px}.photo-frame{height:270px}
+      .seal{width:88px;height:88px;font-size:8px;right:-5px}
+      .product-grid{grid-template-columns:1fr}
+      .product .image{height:205px}
+      .market-grid{grid-template-columns:1fr 1fr}
+      form{grid-template-columns:1fr;padding:20px}
+      .foot{align-items:flex-start;flex-direction:column}
+      .values{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap"><span>INDIAN AGRICULTURAL SOURCING CONNECT</span><span>Connecting India with Gulf markets</span></div></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Maheshwari Agri Trades home">
+        <img src="assets/maheshwari-agri-trades-logo.png" alt="Maheshwari Agri Trades logo">
+        <span><strong>Maheshwari<br>Agri Trades</strong><small>India · Sourcing Connect</small></span>
+      </a>
+      <nav class="links" id="navlinks">
+        <a href="#products">Products</a><a href="#how">How We Work</a><a href="#markets">Markets</a><a href="#about">About</a><a href="#contact">Enquiry</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Discuss Your Requirement ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Rooted in India · Connected to the Gulf</div>
+          <h1>Good sourcing<br>grows <em>good business.</em></h1>
+          <p class="hero-copy">We connect international buyers with Indian suppliers of turmeric, dry red chilli and non-basmati rice. One focused point of contact for supplier discovery, requirement matching and business introductions.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Share Your Requirement ↗</a>
+            <a class="btn gold" href="#products">Explore Products</a>
+          </div>
+          <div class="micro">Independent commission-based sourcing and buyer–supplier coordination.</div>
+        </div>
+        <div class="hero-art">
+          <div class="photo-frame">
+            <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1100&q=85" alt="Indian spices including turmeric and red chilli">
+            <div class="photo-label"><b>From Indian origins</b><span>Turmeric · Red chilli · Rice</span></div>
+          </div>
+          <div class="seal">INDIAN<br>AGRI<br>CONNECTION</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trustbar"><div class="wrap">
+      <div class="trust"><i>✦</i><span>Supplier discovery & introductions</span></div>
+      <div class="trust"><i>✦</i><span>Requirement-led product matching</span></div>
+      <div class="trust"><i>✦</i><span>Commission-based agency model</span></div>
+    </div></div>
+
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our focus commodities</div>
+          <h2>Three products.<br>One dependable connection.</h2>
+          <p>We help buyers explore suitable Indian supply options based on their requested variety, grade, quality parameters and volume.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product">
+            <div class="image"><img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f5?auto=format&fit=crop&w=900&q=85" alt="Turmeric roots and turmeric powder"><span class="number">01 / SPICE</span></div>
+            <div class="product-body"><h3>Indian Turmeric</h3><p>Whole turmeric fingers and powder, subject to buyer specifications and supplier availability.</p><div class="tags"><span class="tag">Whole fingers</span><span class="tag">Powder</span><span class="tag">Curcumin specs</span></div></div>
+          </article>
+          <article class="product">
+            <div class="image"><img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=900&q=85" alt="Dried red chillies"><span class="number">02 / SPICE</span></div>
+            <div class="product-body"><h3>Indian Red Chilli</h3><p>Whole dried red chilli varieties and processed options, matched to colour, pungency and quality requirements.</p><div class="tags"><span class="tag">Whole chilli</span><span class="tag">Variety-led</span><span class="tag">Quality testing</span></div></div>
+          </article>
+          <article class="product">
+            <div class="image"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=85" alt="White rice grains in a wooden bowl"><span class="number">03 / GRAIN</span></div>
+            <div class="product-body"><h3>Non-Basmati Rice</h3><p>Indian non-basmati rice sourcing, with variety, grain, broken percentage and packing defined by buyer needs.</p><div class="tags"><span class="tag">Raw rice</span><span class="tag">Parboiled</span><span class="tag">Buyer specifications</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="model" id="how">
+      <div class="wrap model-grid">
+        <div>
+          <div class="eyebrow">A clear, transparent role</div>
+          <h2>We make the right introduction.</h2>
+          <p>Maheshwari Agri Trades operates as an independent commission agent. We identify potential suppliers, understand buyer requirements and facilitate introductions between the parties.</p>
+          <p>Product sale, export documentation, shipment and payment are handled by the buyer and the appointed supplier/exporter under their own contract.</p>
+          <a class="btn" href="#contact">Start a Conversation ↗</a>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-no">01</div><div><h3>Understand the requirement</h3><p>We collect product, grade, quantity, packing and destination details from the buyer.</p></div></div>
+          <div class="step"><div class="step-no">02</div><div><h3>Identify suitable suppliers</h3><p>We approach relevant Indian suppliers and seek availability, specifications and indicative quotations.</p></div></div>
+          <div class="step"><div class="step-no">03</div><div><h3>Connect both parties</h3><p>We facilitate direct commercial discussions so buyer and supplier can assess the opportunity.</p></div></div>
+          <div class="step"><div class="step-no">04</div><div><h3>Coordinate the introduction</h3><p>Any agency commission is governed by a separate written agreement with the relevant party.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="markets" id="markets">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Our initial market focus</div>
+          <h2>Building connections across the Gulf.</h2>
+          <p>We are developing buyer relationships in key Gulf markets for Indian agricultural commodities.</p>
+        </div>
+        <div class="market-grid">
+          <div class="market"><b>UAE</b><span>United Arab Emirates</span></div>
+          <div class="market"><b>Saudi Arabia</b><span>Kingdom of Saudi Arabia</span></div>
+          <div class="market"><b>Oman</b><span>Sultanate of Oman</span></div>
+          <div class="market"><b>Qatar</b><span>State of Qatar</span></div>
+        </div>
+        <p class="disclaimer">Market focus does not imply existing offices, established distribution agreements or confirmed buyers in these countries.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-mark"><img src="assets/maheshwari-agri-trades-logo.png" alt="Maheshwari Agri Trades – Supporting Farmers, Growing Together"></div>
+        <div>
+          <div class="eyebrow">About Maheshwari Agri Trades</div>
+          <h2>Supporting farmers.<br>Growing together.</h2>
+          <p>Maheshwari Agri Trades is an India-based agricultural commission agency focused on connecting buyers with potential suppliers of Indian turmeric, red chilli and non-basmati rice.</p>
+          <p>Our approach is built around clear communication, requirement-based sourcing and transparent business introductions. We aim to help buyers discover relevant Indian supply options while creating meaningful connections across the agricultural value chain.</p>
+          <div class="values"><div class="value">Transparent introductions</div><div class="value">Requirement-led sourcing</div><div class="value">Long-term relationships</div><div class="value">Clear communication</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="eyebrow">Let's discuss business</div>
+          <h2>What are you looking to source?</h2>
+          <p>Share your product requirement. We can review the details and explore whether a suitable Indian supplier connection is available.</p>
+          <p><strong>Maheshwari Agri Trades</strong><br>India · Agricultural Sourcing & Commission Agency</p>
+          <p class="form-note">Please add your verified business email and phone number before publishing this website.</p>
+        </div>
+        <form id="enquiryForm">
+          <div><label for="name">Name *</label><input id="name" name="name" required placeholder="Your name"></div>
+          <div><label for="company">Company</label><input id="company" name="company" placeholder="Company name"></div>
+          <div><label for="email">Business email *</label><input id="email" name="email" type="email" required placeholder="name@company.com"></div>
+          <div><label for="country">Country *</label><select id="country" name="country" required><option value="">Select country</option><option>UAE</option><option>Saudi Arabia</option><option>Oman</option><option>Qatar</option><option>Other</option></select></div>
+          <div><label for="product">Product *</label><select id="product" name="product" required><option value="">Select product</option><option>Indian Turmeric</option><option>Indian Red Chilli</option><option>Non-Basmati Rice</option><option>More than one product</option></select></div>
+          <div><label for="quantity">Approximate quantity</label><input id="quantity" name="quantity" placeholder="e.g. 20 MT"></div>
+          <div class="full"><label for="message">Your requirement *</label><textarea id="message" name="message" required placeholder="Please mention grade, specifications, packaging and destination port if known."></textarea></div>
+          <div class="full"><button class="btn" type="submit" style="border:0;cursor:pointer;width:100%">Prepare Enquiry Email ↗</button></div>
+          <div class="full form-note">This demo form opens your email application. Configure a verified recipient address or connect a form service before going live. Do not submit confidential documents through this form.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div class="foot-brand"><img src="assets/maheshwari-agri-trades-logo.png" alt=""><div><b>Maheshwari Agri Trades</b><br><small>Supporting Farmers... Growing Together</small></div></div>
+      <small>© <span id="year"></span> Maheshwari Agri Trades. All rights reserved.<br>Independent commission-based sourcing agency.</small>
+    </div>
+  </footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const data=new FormData(this);
+      const recipient='YOUR-BUSINESS-EMAIL@example.com';
+      if(recipient.includes('YOUR-BUSINESS-EMAIL')){
+        alert('Please configure your verified business email address in the website code before using the enquiry form.');
+        return;
+      }
+      const subject=encodeURIComponent('Product enquiry - Maheshwari Agri Trades');
+      const body=encodeURIComponent([...data.entries()].map(([k,v])=>k+': '+v).join('\\n'));
+      window.location.href=`mailto:${recipient}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
